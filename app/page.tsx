@@ -1,7 +1,7 @@
 "use client"
 import React, { useState } from 'react';
 import { Hammer, Camera, FileText, Send } from 'lucide-react';
-import { supabase } from '@/lib/supabase'; // Importando a ponte que criamos
+import { supabase } from './lib/supabase'; // Importando a ponte que criamos
 
 export default function App() {
   const [nome, setNome] = useState('');
