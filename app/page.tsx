@@ -11,7 +11,7 @@ export default function App() {
   async function salvarOrcamento(e: any) {
     e.preventDefault();
     const { data, error } = await supabase
-      .from('orçamentos') // Nome da tabela que criamos no Supabase
+      .from('orcamentos') // Nome da tabela que criamos no Supabase
       .insert([{ cliente_nome: nome, projeto_nome: projeto, valor_estimado: valor }]);
 
     if (error) {
